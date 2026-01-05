@@ -1,10 +1,10 @@
 # CSSTree patches and Webref
 
-Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
+Generated on **2026-01-05T15:39:00.231Z** using **v2.25.0** of MDN data.
 
 
 <details>
-<summary>33 property patches missing from Webref</summary>
+<summary>32 property patches missing from Webref</summary>
 
 - `-moz-background-clip`
 ```
@@ -114,11 +114,6 @@ none | circle | disc | square
 ```
 none | element | auto
 ```
-- [`-webkit-user-select`](https://drafts.csswg.org/css-ui-4/#propdef--webkit-user-select)
-```
-webref:  undefined
-csstree: auto | none | text | all
-```
 - `behavior`
 ```
 <url>+
@@ -143,7 +138,7 @@ auto | <svg-length>
 
 
 <details>
-<summary>42 property patches with a different syntax in Webref</summary>
+<summary>43 property patches with a different syntax in Webref</summary>
 
 - [`-webkit-appearance`](https://drafts.csswg.org/css-ui-4/#propdef--webkit-appearance)
 ```
@@ -152,13 +147,18 @@ csstree: none | button | button-bevel | caps-lock-indicator | caret | checkbox |
 ```
 - [`-webkit-background-clip`](https://compat.spec.whatwg.org/#propdef--webkit-background-clip)
 ```
-webref:  <bg-clip>#
+webref:  <visual-box>#
 csstree: [ <box> | border | padding | content | text ]#
 ```
 - [`-webkit-mask-box-image`](https://compat.spec.whatwg.org/#propdef--webkit-mask-box-image)
 ```
 webref:  <'mask-border-source'> || <'mask-border-slice'> [ / <'mask-border-width'>? [ / <'mask-border-outset'> ]? ]? || <'mask-border-repeat'> || <'mask-border-mode'>
 csstree: [ <url> | <gradient> | none ] [ <length-percentage>{4} <-webkit-mask-box-repeat>{2} ]?
+```
+- [`-webkit-user-select`](https://drafts.csswg.org/css-ui-4/#propdef--webkit-user-select)
+```
+webref:  auto | text | none | contain | all
+csstree: auto | none | text | all
 ```
 - [`alignment-baseline`](https://drafts.csswg.org/css-inline-3/#propdef-alignment-baseline)
 ```
@@ -192,7 +192,7 @@ csstree: [ [ <url> [ <x> <y> ]? , ]* [ auto | default | none | context-menu | he
 ```
 - [`display`](https://drafts.csswg.org/css-display-4/#propdef-display)
 ```
-webref:  [ <display-outside> || <display-inside> ] | <display-listitem> | <display-internal> | <display-box> | <display-legacy> | <display-outside> || [ <display-inside> | math ]
+webref:  [ <display-outside> || <display-inside> ] | <display-listitem> | <display-internal> | <display-box> | <display-legacy> | grid-lanes | inline-grid-lanes | ruby | ruby-base | ruby-text | ruby-base-container | ruby-text-container | <display-outside> || [ <display-inside> | math ]
 csstree: | <-non-standard-display>
 ```
 - [`dominant-baseline`](https://drafts.csswg.org/css-inline-3/#propdef-dominant-baseline)
@@ -200,12 +200,12 @@ csstree: | <-non-standard-display>
 webref:  auto | text-bottom | alphabetic | ideographic | middle | central | mathematical | hanging | text-top
 csstree: auto | use-script | no-change | reset-size | ideographic | alphabetic | hanging | mathematical | central | middle | text-after-edge | text-before-edge
 ```
-- [`fill-opacity`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-opacity)
+- [`fill-opacity`](https://drafts.csswg.org/fill-stroke/#propdef-fill-opacity)
 ```
 webref:  <'opacity'>
 csstree: <number-zero-one>
 ```
-- [`filter`](https://drafts.fxtf.org/filter-effects-1/#propdef-filter)
+- [`filter`](https://drafts.csswg.org/filter-effects-1/#propdef-filter)
 ```
 webref:  none | <filter-value-list>
 csstree: | <-ms-filter-function-list>
@@ -285,27 +285,27 @@ csstree: <time> | none | x-weak | weak | medium | strong | x-strong
 webref:  [ <'scroll-timeline-name'> <'scroll-timeline-axis'>? ]#
 csstree: [ <'scroll-timeline-name'> || <'scroll-timeline-axis'> ]#
 ```
-- [`stroke-dasharray`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-dasharray)
+- [`stroke-dasharray`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-dasharray)
 ```
 webref:  none | [<length-percentage> | <number>]+#
 csstree: none | [ <svg-length>+ ]#
 ```
-- [`stroke-dashoffset`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-dashoffset)
+- [`stroke-dashoffset`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-dashoffset)
 ```
 webref:  <length-percentage> | <number>
 csstree: <svg-length>
 ```
-- [`stroke-linejoin`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-linejoin)
+- [`stroke-linejoin`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-linejoin)
 ```
 webref:  [ crop | arcs | miter ] || [ bevel | round | fallback ]
 csstree: miter | round | bevel
 ```
-- [`stroke-miterlimit`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-miterlimit)
+- [`stroke-miterlimit`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-miterlimit)
 ```
 webref:  <number>
 csstree: <number-one-or-greater>
 ```
-- [`stroke-width`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-width)
+- [`stroke-width`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-width)
 ```
 webref:  [<length-percentage> | <number>]#
 csstree: <svg-length>
@@ -322,22 +322,22 @@ csstree: auto | <time>
 ```
 - [`voice-family`](https://drafts.csswg.org/css-speech-1/#propdef-voice-family)
 ```
-webref:  [[<family-name> | <generic-voice>],]* [<family-name> | <generic-voice>] | preserve
+webref:  [ <voice-family-name> | <generic-voice> ]# | preserve
 csstree: [ [ <family-name> | <generic-voice> ] , ]* [ <family-name> | <generic-voice> ] | preserve
 ```
 - [`voice-pitch`](https://drafts.csswg.org/css-speech-1/#propdef-voice-pitch)
 ```
-webref:  <frequency [0Hz,∞]> && absolute | [[x-low | low | medium | high | x-high] || [<frequency> | <semitones> | <percentage>]]
+webref:  <frequency [0Hz,∞]> && absolute | [ [ x-low | low | medium | high | x-high ] || [ <frequency [0Hz,∞]> | <semitones> | <percentage> ] ]
 csstree: <frequency> && absolute | [ [ x-low | low | medium | high | x-high ] || [ <frequency> | <semitones> | <percentage> ] ]
 ```
 - [`voice-range`](https://drafts.csswg.org/css-speech-1/#propdef-voice-range)
 ```
-webref:  <frequency [0Hz,∞]> && absolute | [[x-low | low | medium | high | x-high] || [<frequency> | <semitones> | <percentage>]]
+webref:  <frequency [0Hz,∞]> && absolute | [ [ x-low | low | medium | high | x-high ] || [ <frequency [0Hz,∞]> | <semitones> | <percentage> ] ]
 csstree: <frequency> && absolute | [ [ x-low | low | medium | high | x-high ] || [ <frequency> | <semitones> | <percentage> ] ]
 ```
 - [`voice-rate`](https://drafts.csswg.org/css-speech-1/#propdef-voice-rate)
 ```
-webref:  [normal | x-slow | slow | medium | fast | x-fast] || <percentage [0,∞]>
+webref:  [ normal | x-slow | slow | medium | fast | x-fast ] || <percentage [0,∞]>
 csstree: [ normal | x-slow | slow | medium | fast | x-fast ] || <percentage>
 ```
 - [`width`](https://drafts.csswg.org/css-sizing-3/#propdef-width)
@@ -380,7 +380,7 @@ csstree: | <svg-writing-mode>
 
 
 <details>
-<summary>58 type patches missing from Webref</summary>
+<summary>54 type patches missing from Webref</summary>
 
 - `-legacy-gradient`
 ```
@@ -506,11 +506,6 @@ child | young | old
 ```
 <any-value>
 ```
-- [`basic-shape`](https://drafts.csswg.org/css-shapes-1/#typedef-basic-shape)
-```
-webref:  undefined
-csstree: <inset()> | <xywh()> | <rect()> | <circle()> | <ellipse()> | <polygon()> | <path()>
-```
 - [`bottom`](https://drafts.csswg.org/css2/#value-def-bottom)
 ```
 webref:  undefined
@@ -568,21 +563,6 @@ rect( [ <length-percentage> | auto ]{4} [ round <'border-radius'> ]? )
 webref:  undefined
 csstree: <length> | auto
 ```
-- [`scope-end`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-end)
-```
-webref:  undefined
-csstree: <forgiving-selector-list>
-```
-- [`scope-start`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start)
-```
-webref:  undefined
-csstree: <forgiving-selector-list>
-```
-- [`shape`](https://drafts.csswg.org/css2/#value-def-shape)
-```
-webref:  undefined
-csstree: rect( <top>, <right>, <bottom>, <left> ) | rect( <top> <right> <bottom> <left> )
-```
 - [`size-feature`](https://drafts.csswg.org/css-conditional-5/#typedef-size-feature)
 ```
 webref:  undefined
@@ -630,7 +610,7 @@ xywh( <length-percentage>{2} <length-percentage [0,∞]>{2} [ round <'border-rad
 
 
 <details>
-<summary>28 type patches with a different syntax in Webref</summary>
+<summary>32 type patches with a different syntax in Webref</summary>
 
 - [`anchor-size()`](https://drafts.csswg.org/css-anchor-position-1/#funcdef-anchor-size)
 ```
@@ -646,6 +626,11 @@ csstree: anchor( <anchor-element>? && <anchor-side>, <length-percentage>? )
 ```
 webref:  [ <ident-token>? '|' ]? <ident-token>
 csstree: <wq-name>
+```
+- [`basic-shape`](https://drafts.csswg.org/css-shapes-1/#typedef-basic-shape)
+```
+webref:  <basic-shape-rect> | <circle()> | <ellipse()> | <polygon()> | <path()> | <shape()>
+csstree: <inset()> | <xywh()> | <rect()> | <circle()> | <ellipse()> | <polygon()> | <path()>
 ```
 - [`bg-clip`](https://drafts.csswg.org/css-backgrounds-4/#typedef-bg-clip)
 ```
@@ -727,7 +712,7 @@ csstree: oklab( [ <percentage> | <number> | none] [ <percentage> | <number> | no
 webref:  oklch([from <color>]? [<percentage> | <number> | none] [<percentage> | <number> | none] [<hue> | none] [ / [<alpha-value> | none] ]? )
 csstree: oklch( [ <percentage> | <number> | none] [ <percentage> | <number> | none] [ <hue> | none] [ / [<alpha-value> | none] ]? )
 ```
-- [`paint`](https://drafts.fxtf.org/fill-stroke-3/#typedef-paint)
+- [`paint`](https://drafts.csswg.org/fill-stroke/#typedef-paint)
 ```
 webref:  none | <image> | <svg-paint>
 csstree: none | <color> | <url> [ none | <color> ]? | context-fill | context-stroke
@@ -751,6 +736,21 @@ csstree: ':' <pseudo-class-selector> | <legacy-pseudo-element-selector>
 ```
 webref:  ( <container-query> ) | ( <size-feature> ) | style( <style-query> ) | scroll-state( <scroll-state-query> ) | <general-enclosed>
 csstree: ( <container-condition> ) | ( <size-feature> ) | style( <style-query> ) | <general-enclosed>
+```
+- [`scope-end`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-end)
+```
+webref:  <selector-list>
+csstree: <forgiving-selector-list>
+```
+- [`scope-start`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start)
+```
+webref:  <selector-list>
+csstree: <forgiving-selector-list>
+```
+- [`shape`](https://drafts.csswg.org/css2/#value-def-shape)
+```
+webref:  rect(<top>, <right>, <bottom>, <left>)
+csstree: rect( <top>, <right>, <bottom>, <left> ) | rect( <top> <right> <bottom> <left> )
 ```
 - [`style-feature`](https://drafts.csswg.org/css-conditional-5/#typedef-style-feature)
 ```

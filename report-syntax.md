@@ -1,6 +1,6 @@
 # Syntax mismatches between MDN data and Webref
 
-Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
+Generated on **2026-01-05T15:39:00.231Z** using **v2.25.0** of MDN data.
 
 
 <details>
@@ -184,7 +184,7 @@ mdn:    oklch( [ <percentage> | <number> | none] [ <percentage> | <number> | non
 webref: polygon( <'fill-rule'>? [ round <length> ]? , [<length-percentage> <length-percentage>]# )
 mdn:    polygon( <'fill-rule'>? , [ <length-percentage> <length-percentage> ]# )
 ```
-- [`rect()`](https://drafts.fxtf.org/css-masking-1/#funcdef-clip-rect) for `clip`
+- [`rect()`](https://drafts.csswg.org/css-masking-1/#funcdef-clip-rect) for `clip`
 ```
 webref: rect( <top>, <right>, <bottom>, <left> )
 mdn:    rect( [ <length-percentage> | auto ]{4} [ round <'border-radius'> ]? )
@@ -267,7 +267,7 @@ mdn:    <length>
 ```
 - [`-webkit-user-select`](https://drafts.csswg.org/css-ui-4/#propdef--webkit-user-select)
 ```
-webref: unknown syntax
+webref: auto | text | none | contain | all
 mdn:    auto | text | none | all
 ```
 - [`align-items`](https://drafts.csswg.org/css-align-3/#propdef-align-items)
@@ -290,9 +290,9 @@ mdn:    initial | inherit | unset | revert | revert-layer
 webref: none | auto | base | base-select | <compat-auto> | <compat-special> | base
 mdn:    none | auto | <compat-auto> | <compat-special>
 ```
-- [`background-blend-mode`](https://drafts.fxtf.org/compositing-2/#propdef-background-blend-mode)
+- [`background-blend-mode`](https://drafts.csswg.org/compositing-2/#propdef-background-blend-mode)
 ```
-webref: <mix-blend-mode>#
+webref: <'mix-blend-mode'>#
 mdn:    <blend-mode>#
 ```
 - [`baseline-shift`](https://drafts.csswg.org/css-inline-3/#propdef-baseline-shift)
@@ -470,7 +470,7 @@ mdn:    <'caret-color'> || <'caret-shape'>
 webref: inline-start | inline-end | block-start | block-end | left | right | top | bottom | both-inline | both-block | both | none
 mdn:    none | left | right | both | inline-start | inline-end
 ```
-- [`clip`](https://drafts.fxtf.org/css-masking-1/#propdef-clip)
+- [`clip`](https://drafts.csswg.org/css-masking-1/#propdef-clip)
 ```
 webref: <rect()> | auto
 mdn:    <shape> | auto
@@ -582,7 +582,7 @@ mdn:    none | path(<string>)
 ```
 - [`display`](https://drafts.csswg.org/css-display-4/#propdef-display)
 ```
-webref: [ <display-outside> || <display-inside> ] | <display-listitem> | <display-internal> | <display-box> | <display-legacy> | <display-outside> || [ <display-inside> | math ]
+webref: [ <display-outside> || <display-inside> ] | <display-listitem> | <display-internal> | <display-box> | <display-legacy> | grid-lanes | inline-grid-lanes | ruby | ruby-base | ruby-text | ruby-base-container | ruby-text-container | <display-outside> || [ <display-inside> | math ]
 mdn:    [ <display-outside> || <display-inside> ] | <display-listitem> | <display-internal> | <display-box> | <display-legacy>
 ```
 - [`field-sizing`](https://drafts.csswg.org/css-forms-1/#propdef-field-sizing)
@@ -695,7 +695,7 @@ mdn:    <'top'>
 webref: auto | <length-percentage>
 mdn:    <'top'>
 ```
-- [`isolation`](https://drafts.fxtf.org/compositing-2/#propdef-isolation)
+- [`isolation`](https://drafts.csswg.org/compositing-2/#propdef-isolation)
 ```
 webref: <isolation-mode>
 mdn:    auto | isolate
@@ -750,7 +750,7 @@ mdn:    none | <url>
 webref: none | <marker-ref>
 mdn:    none | <url>
 ```
-- [`mask-border-slice`](https://drafts.fxtf.org/css-masking-1/#propdef-mask-border-slice)
+- [`mask-border-slice`](https://drafts.csswg.org/css-masking-1/#propdef-mask-border-slice)
 ```
 webref: [ <number> | <percentage> ]{1,4} fill?
 mdn:    <number-percentage>{1,4} fill?
@@ -779,6 +779,11 @@ mdn:    auto | <length-percentage [0,∞]> | min-content | max-content | fit-con
 ```
 webref: auto | <length-percentage [0,∞]> | min-content | max-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()> | stretch | fit-content | contain
 mdn:    auto | <length-percentage [0,∞]> | min-content | max-content | fit-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()>
+```
+- [`mix-blend-mode`](https://drafts.csswg.org/compositing-2/#propdef-mix-blend-mode)
+```
+webref: <blend-mode> | plus-lighter
+mdn:    <blend-mode> | plus-darker | plus-lighter
 ```
 - [`object-fit`](https://drafts.csswg.org/css-images-4/#propdef-object-fit)
 ```
@@ -829,6 +834,11 @@ mdn:    auto | none | visiblePainted | visibleFill | visibleStroke | visible | p
 ```
 webref: static | relative | absolute | sticky | fixed | <running()>
 mdn:    static | relative | absolute | sticky | fixed
+```
+- [`position-anchor`](https://drafts.csswg.org/css-anchor-position-1/#propdef-position-anchor)
+```
+webref: none | auto | <anchor-name>
+mdn:    auto | <anchor-name>
 ```
 - [`position-try-fallbacks`](https://drafts.csswg.org/css-anchor-position-1/#propdef-position-try-fallbacks)
 ```
@@ -930,32 +940,22 @@ mdn:    <length-percentage>
 webref: none | [ <basic-shape> || <shape-box> ] | <image>
 mdn:    none | [ <shape-box> || <basic-shape> ] | <image>
 ```
-- [`stop-color`](https://svgwg.org/svg2-draft/pservers.html#StopColorProperty)
-```
-webref: unknown syntax
-mdn:    <'color'>
-```
-- [`stop-opacity`](https://svgwg.org/svg2-draft/pservers.html#StopOpacityProperty)
-```
-webref: unknown syntax
-mdn:    <'opacity'>
-```
-- [`stroke-color`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-color)
+- [`stroke-color`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-color)
 ```
 webref: <color>#
 mdn:    <color>
 ```
-- [`stroke-dasharray`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-dasharray)
+- [`stroke-dasharray`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-dasharray)
 ```
 webref: none | [<length-percentage> | <number>]+#
 mdn:    none | <dasharray>
 ```
-- [`stroke-linejoin`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-linejoin)
+- [`stroke-linejoin`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-linejoin)
 ```
 webref: [ crop | arcs | miter ] || [ bevel | round | fallback ]
 mdn:    miter | miter-clip | round | bevel | arcs
 ```
-- [`stroke-width`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-width)
+- [`stroke-width`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-width)
 ```
 webref: [<length-percentage> | <number>]#
 mdn:    <length-percentage> | <number>
@@ -1255,17 +1255,22 @@ mdn:    :where( <complex-selector-list> )
 
 
 <details>
-<summary>105 syntaxes mismatches (out of 357 syntaxes in common)</summary>
+<summary>91 syntaxes mismatches (out of 358 syntaxes in common)</summary>
 
 - [`absolute-size`](https://drafts.csswg.org/css2/#value-def-absolute-size)
 ```
-webref: unknown syntax
+webref: xx-small | x-small | small | medium | large | x-large | xx-large
 mdn:    xx-small | x-small | small | medium | large | x-large | xx-large | xxx-large
 ```
 - [`an+b`](https://drafts.csswg.org/css-syntax-3/#anb-production)
 ```
 webref: odd | even | <integer> | <n-dimension> | '+'? n | -n | <ndashdigit-dimension> | '+'? <ndashdigit-ident> | <dashndashdigit-ident> | <n-dimension> <signed-integer> | '+'? n <signed-integer> | -n <signed-integer> | <ndash-dimension> <signless-integer> | '+'? n- <signless-integer> | -n- <signless-integer> | <n-dimension> ['+' | '-'] <signless-integer> | '+'? n ['+' | '-'] <signless-integer> | -n ['+' | '-'] <signless-integer>
 mdn:    odd | even | <integer> | <n-dimension> | '+'?† n | -n | <ndashdigit-dimension> | '+'?† <ndashdigit-ident> | <dashndashdigit-ident> | <n-dimension> <signed-integer> | '+'?† n <signed-integer> | -n <signed-integer> | <ndash-dimension> <signless-integer> | '+'?† n- <signless-integer> | -n- <signless-integer> | <n-dimension> ['+' | '-'] <signless-integer> | '+'?† n ['+' | '-'] <signless-integer> | -n ['+' | '-'] <signless-integer>
+```
+- [`auto-repeat`](https://drafts.csswg.org/css-grid-3/#typedef-auto-repeat)
+```
+webref: repeat( [ auto-fill | auto-fit ] , [ <line-names>? <track-size> ]+ <line-names>? )
+mdn:    repeat( [ auto-fill | auto-fit ] , [ <line-names>? <fixed-size> ]+ <line-names>? )
 ```
 - [`baseline-position`](https://drafts.csswg.org/css-align-3/#typedef-baseline-position)
 ```
@@ -1274,7 +1279,7 @@ mdn:    [ first | last ]? baseline
 ```
 - [`basic-shape`](https://drafts.csswg.org/css-shapes-1/#typedef-basic-shape)
 ```
-webref: unknown syntax
+webref: <basic-shape-rect> | <circle()> | <ellipse()> | <polygon()> | <path()> | <shape()>
 mdn:    <inset()> | <xywh()> | <rect()> | <circle()> | <ellipse()> | <polygon()> | <path()>
 ```
 - [`bg-clip`](https://drafts.csswg.org/css-backgrounds-4/#typedef-bg-clip)
@@ -1292,9 +1297,9 @@ mdn:    <bg-image> || <bg-position> [ / <bg-size> ]? || <repeat-style> || <attac
 webref: <position> | <position-three>
 mdn:    [ [ left | center | right | top | bottom | <length-percentage> ] | [ left | center | right | <length-percentage> ] [ top | center | bottom | <length-percentage> ] | [ center | [ left | right ] <length-percentage>? ] && [ center | [ top | bottom ] <length-percentage>? ] ]
 ```
-- [`blend-mode`](https://drafts.fxtf.org/compositing-2/#ltblendmodegt)
+- [`blend-mode`](https://drafts.csswg.org/compositing-2/#ltblendmodegt)
 ```
-webref: normal | multiply | screen | overlay | darken | lighten | color-dodge |color-burn | hard-light | soft-light | difference | exclusion | hue | saturation | color | luminosity
+webref: normal | darken | multiply | color-burn | lighten | screen | color-dodge | overlay | soft-light | hard-light | difference | exclusion | hue | saturation | color | luminosity
 mdn:    normal | multiply | screen | overlay | darken | lighten | color-dodge | color-burn | hard-light | soft-light | difference | exclusion | hue | saturation | color | luminosity
 ```
 - [`calc-product`](https://drafts.csswg.org/css-values-4/#typedef-calc-product)
@@ -1357,20 +1362,10 @@ mdn:    [ <string> | <image | <attr()> | <quote> | <counter> ]+
 webref: [ <string> | <image> | <attr()> | contents | <quote> | <leader()> | <target> | <string()> | <content()> | <counter> ]+
 mdn:    [ <string> | <image | <attr()> | <quote> | <counter> ]+ 
 ```
-- [`counter-name`](https://drafts.csswg.org/css-lists-3/#typedef-counter-name)
-```
-webref: unknown syntax
-mdn:    <custom-ident>
-```
 - [`counter-style`](https://drafts.csswg.org/css-counter-styles-3/#typedef-counter-style)
 ```
 webref: <counter-style-name> | <symbols()>
 mdn:    <counter-style-name> | symbols()
-```
-- [`counter-style-name`](https://drafts.csswg.org/css-counter-styles-3/#typedef-counter-style-name)
-```
-webref: unknown syntax
-mdn:    <custom-ident>
 ```
 - [`cross-fade()`](https://drafts.csswg.org/css-images-4/#funcdef-cross-fade)
 ```
@@ -1382,11 +1377,6 @@ mdn:    cross-fade( <cf-mixing-image> , <cf-final-image>? )
 webref: auto | default | none | context-menu | help | pointer | progress | wait | cell | crosshair | text | vertical-text | alias | copy | move | no-drop | not-allowed | grab | grabbing | e-resize | n-resize | ne-resize | nw-resize | s-resize | se-resize | sw-resize | w-resize | ew-resize | ns-resize | nesw-resize | nwse-resize | col-resize | row-resize | all-scroll | zoom-in | zoom-out
 mdn:    auto | default | none | context-menu | help | pointer | progress | wait | cell | crosshair | text | vertical-text | alias | copy | move | no-drop | not-allowed | e-resize | n-resize | ne-resize | nw-resize | s-resize | se-resize | sw-resize | w-resize | ew-resize | ns-resize | nesw-resize | nwse-resize | col-resize | row-resize | all-scroll | zoom-in | zoom-out | grab | grabbing
 ```
-- [`dashndashdigit-ident`](https://drafts.csswg.org/css-syntax-3/#typedef-dashndashdigit-ident)
-```
-webref: unknown syntax
-mdn:    <ident-token>
-```
 - [`display-legacy`](https://drafts.csswg.org/css-display-4/#typedef-display-legacy)
 ```
 webref: inline-block | inline-table | inline-flex | inline-grid
@@ -1397,14 +1387,19 @@ mdn:    inline-block | inline-list-item | inline-table | inline-flex | inline-gr
 webref: env( <custom-ident> <integer [0,∞]>*, <declaration-value>? )
 mdn:    env( <custom-ident> , <declaration-value>? )
 ```
+- [`feature-tag-value`](https://drafts.csswg.org/css-fonts-4/#feature-tag-value) for `font-feature-settings`
+```
+webref: <opentype-tag> [ <integer [0,∞]> | on | off ]?
+mdn:    <string> [ <integer> | on | off ]?
+```
 - [`feature-value-name`](https://drafts.csswg.org/css-fonts-4/#feature-value-name-value)
 ```
 webref: <ident>
 mdn:    <custom-ident>
 ```
-- [`filter-function`](https://drafts.fxtf.org/filter-effects-1/#typedef-filter-function)
+- [`filter-function`](https://drafts.csswg.org/filter-effects-1/#typedef-filter-function)
 ```
-webref: <blur()> | <brightness()> | <contrast()> | <drop-shadow()> | <grayscale()> | <hue-rotate()> | <invert()> | <opacity()> | <sepia()> | <saturate()>
+webref: blur() | brightness() | contrast() | drop-shadow() | grayscale() | hue-rotate() | invert() | opacity() | sepia() | saturate()
 mdn:    <blur()> | <brightness()> | <contrast()> | <drop-shadow()> | <grayscale()> | <hue-rotate()> | <invert()> | <opacity()> | <saturate()> | <sepia()>
 ```
 - [`final-bg-layer`](https://drafts.csswg.org/css-backgrounds-4/#typedef-final-bg-layer)
@@ -1467,11 +1462,6 @@ mdn:    [ <image> | <string> ] [ <resolution> || type(<string>) ]
 webref: <length-percentage [0,∞]> | min-content | max-content | auto
 mdn:    <length-percentage> | min-content | max-content | auto
 ```
-- [`integer`](https://drafts.csswg.org/css-values-4/#integer-value)
-```
-webref: unknown syntax
-mdn:    <number-token>
-```
 - [`keyframe-selector`](https://drafts.csswg.org/css-animations-1/#typedef-keyframe-selector)
 ```
 webref: from | to | <percentage [0,100]>
@@ -1530,30 +1520,10 @@ mdn:    <mf-name> [ '<' | '>' ]? '='? <mf-value>
 webref: minmax(min, max)
 mdn:    minmax( [ <length-percentage> | min-content | max-content | auto ] , [ <length-percentage> | <flex> | min-content | max-content | auto ] )
 ```
-- [`n-dimension`](https://drafts.csswg.org/css-syntax-3/#typedef-n-dimension)
-```
-webref: unknown syntax
-mdn:    <dimension-token>
-```
 - [`named-color`](https://drafts.csswg.org/css-color-4/#typedef-named-color)
 ```
-webref: unknown syntax
+webref: aliceblue | antiquewhite | aqua | aquamarine | azure | beige | bisque | black | blanchedalmond | blue | blueviolet | brown | burlywood | cadetblue | chartreuse | chocolate | coral | cornflowerblue | cornsilk | crimson | cyan | darkblue | darkcyan | darkgoldenrod | darkgray | darkgreen | darkgrey | darkkhaki | darkmagenta | darkolivegreen | darkorange | darkorchid | darkred | darksalmon | darkseagreen | darkslateblue | darkslategray | darkslategrey | darkturquoise | darkviolet | deeppink | deepskyblue | dimgray | dimgrey | dodgerblue | firebrick | floralwhite | forestgreen | fuchsia | gainsboro | ghostwhite | gold | goldenrod | gray | green | greenyellow | grey | honeydew | hotpink | indianred | indigo | ivory | khaki | lavender | lavenderblush | lawngreen | lemonchiffon | lightblue | lightcoral | lightcyan | lightgoldenrodyellow | lightgray | lightgreen | lightgrey | lightpink | lightsalmon | lightseagreen | lightskyblue | lightslategray | lightslategrey | lightsteelblue | lightyellow | lime | limegreen | linen | magenta | maroon | mediumaquamarine | mediumblue | mediumorchid | mediumpurple | mediumseagreen | mediumslateblue | mediumspringgreen | mediumturquoise | mediumvioletred | midnightblue | mintcream | mistyrose | moccasin | navajowhite | navy | oldlace | olive | olivedrab | orange | orangered | orchid | palegoldenrod | palegreen | paleturquoise | palevioletred | papayawhip | peachpuff | peru | pink | plum | powderblue | purple | rebeccapurple | red | rosybrown | royalblue | saddlebrown | salmon | sandybrown | seagreen | seashell | sienna | silver | skyblue | slateblue | slategray | slategrey | snow | springgreen | steelblue | tan | teal | thistle | tomato | turquoise | violet | wheat | white | whitesmoke | yellow | yellowgreen | transparent
 mdn:    aliceblue | antiquewhite | aqua | aquamarine | azure | beige | bisque | black | blanchedalmond | blue | blueviolet | brown | burlywood | cadetblue | chartreuse | chocolate | coral | cornflowerblue | cornsilk | crimson | cyan | darkblue | darkcyan | darkgoldenrod | darkgray | darkgreen | darkgrey | darkkhaki | darkmagenta | darkolivegreen | darkorange | darkorchid | darkred | darksalmon | darkseagreen | darkslateblue | darkslategray | darkslategrey | darkturquoise | darkviolet | deeppink | deepskyblue | dimgray | dimgrey | dodgerblue | firebrick | floralwhite | forestgreen | fuchsia | gainsboro | ghostwhite | gold | goldenrod | gray | green | greenyellow | grey | honeydew | hotpink | indianred | indigo | ivory | khaki | lavender | lavenderblush | lawngreen | lemonchiffon | lightblue | lightcoral | lightcyan | lightgoldenrodyellow | lightgray | lightgreen | lightgrey | lightpink | lightsalmon | lightseagreen | lightskyblue | lightslategray | lightslategrey | lightsteelblue | lightyellow | lime | limegreen | linen | magenta | maroon | mediumaquamarine | mediumblue | mediumorchid | mediumpurple | mediumseagreen | mediumslateblue | mediumspringgreen | mediumturquoise | mediumvioletred | midnightblue | mintcream | mistyrose | moccasin | navajowhite | navy | oldlace | olive | olivedrab | orange | orangered | orchid | palegoldenrod | palegreen | paleturquoise | palevioletred | papayawhip | peachpuff | peru | pink | plum | powderblue | purple | rebeccapurple | red | rosybrown | royalblue | saddlebrown | salmon | sandybrown | seagreen | seashell | sienna | silver | skyblue | slateblue | slategray | slategrey | snow | springgreen | steelblue | tan | teal | thistle | tomato | turquoise | violet | wheat | white | whitesmoke | yellow | yellowgreen
-```
-- [`ndash-dimension`](https://drafts.csswg.org/css-syntax-3/#typedef-ndash-dimension)
-```
-webref: unknown syntax
-mdn:    <dimension-token>
-```
-- [`ndashdigit-dimension`](https://drafts.csswg.org/css-syntax-3/#typedef-ndashdigit-dimension)
-```
-webref: unknown syntax
-mdn:    <dimension-token>
-```
-- [`ndashdigit-ident`](https://drafts.csswg.org/css-syntax-3/#typedef-ndashdigit-ident)
-```
-webref: unknown syntax
-mdn:    <ident-token>
 ```
 - [`oklab()`](https://drafts.csswg.org/css-color-5/#funcdef-oklab)
 ```
@@ -1567,7 +1537,7 @@ mdn:    oklch( [ <percentage> | <number> | none] [ <percentage> | <number> | non
 ```
 - [`outline-line-style`](https://drafts.csswg.org/css-ui-4/#typedef-outline-line-style)
 ```
-webref: unknown syntax
+webref: none | auto | dotted | dashed | solid | double | groove | ridge | inset | outset
 mdn:    none | dotted | dashed | solid | double | groove | ridge | inset | outset
 ```
 - [`page-selector`](https://drafts.csswg.org/css-page-3/#typedef-page-selector)
@@ -1580,20 +1550,10 @@ mdn:    <pseudo-page>+ | <ident> <pseudo-page>*
 webref: <page-selector>#
 mdn:    [ <page-selector># ]?
 ```
-- [`page-size`](https://drafts.csswg.org/css-page-3/#typedef-page-size-page-size) for `size`
-```
-webref: unknown syntax
-mdn:    A5 | A4 | A3 | B5 | B4 | JIS-B5 | JIS-B4 | letter | legal | ledger
-```
-- [`paint`](https://drafts.fxtf.org/fill-stroke-3/#typedef-paint)
+- [`paint`](https://drafts.csswg.org/fill-stroke/#typedef-paint)
 ```
 webref: none | <image> | <svg-paint>
 mdn:    none | <color> | <url> [none | <color>]? | context-fill | context-stroke
-```
-- [`palette-identifier`](https://drafts.csswg.org/css-fonts-4/#typedef-font-palette-palette-identifier) for `font-palette`
-```
-webref: unknown syntax
-mdn:    <dashed-ident>
 ```
 - [`palette-mix()`](https://drafts.csswg.org/css-fonts-4/#typedef-font-palette-palette-mix) for `font-palette`
 ```
@@ -1630,7 +1590,7 @@ mdn:    ':' <ident-token> | ':' <function-token> <any-value> ')'
 webref: : <pseudo-class-selector> | <legacy-pseudo-element-selector>
 mdn:    ':' <pseudo-class-selector>
 ```
-- [`rect()`](https://drafts.fxtf.org/css-masking-1/#funcdef-clip-rect) for `clip`
+- [`rect()`](https://drafts.csswg.org/css-masking-1/#funcdef-clip-rect) for `clip`
 ```
 webref: rect( <top>, <right>, <bottom>, <left> )
 mdn:    rect( [ <length-percentage> | auto ]{4} [ round <'border-radius'> ]? )
@@ -1639,11 +1599,6 @@ mdn:    rect( [ <length-percentage> | auto ]{4} [ round <'border-radius'> ]? )
 ```
 webref: srgb | srgb-linear | display-p3 | display-p3-linear | a98-rgb | prophoto-rgb | rec2020 | lab | oklab | <xyz-space>
 mdn:    srgb | srgb-linear | display-p3 | a98-rgb | prophoto-rgb | rec2020 | lab | oklab | xyz | xyz-d50 | xyz-d65
-```
-- [`relative-size`](https://drafts.csswg.org/css2/#value-def-relative-size)
-```
-webref: unknown syntax
-mdn:    larger | smaller
 ```
 - [`repeat-style`](https://drafts.csswg.org/css-backgrounds-4/#typedef-repeat-style)
 ```
@@ -1680,16 +1635,6 @@ mdn:    scaleX( [ <number> | <percentage> ] )
 webref: scaleY( <number> )
 mdn:    scaleY( [ <number> | <percentage> ] )
 ```
-- [`scope-end`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-end)
-```
-webref: unknown syntax
-mdn:    <selector-list>
-```
-- [`scope-start`](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start)
-```
-webref: unknown syntax
-mdn:    <selector-list>
-```
 - [`scroll-state-feature`](https://drafts.csswg.org/css-conditional-5/#typedef-scroll-state-feature)
 ```
 webref: unknown syntax
@@ -1700,25 +1645,10 @@ mdn:    <media-query-list>
 webref: <color>? && [ <length>{2} [ <length [0,∞]> <length>? ]? ] && inset?
 mdn:    inset? && <length>{2,4} && <color>?
 ```
-- [`shape`](https://drafts.csswg.org/css2/#value-def-shape)
-```
-webref: unknown syntax
-mdn:    rect(<top>, <right>, <bottom>, <left>)
-```
 - [`shape-box`](https://drafts.csswg.org/css-shapes-1/#typedef-shape-box)
 ```
 webref: <visual-box> | margin-box | half-border-box
 mdn:    <visual-box> | margin-box
-```
-- [`signed-integer`](https://drafts.csswg.org/css-syntax-3/#typedef-signed-integer)
-```
-webref: unknown syntax
-mdn:    <number-token>
-```
-- [`signless-integer`](https://drafts.csswg.org/css-syntax-3/#typedef-signless-integer)
-```
-webref: unknown syntax
-mdn:    <number-token>
 ```
 - [`single-animation-iteration-count`](https://drafts.csswg.org/css-animations-1/#typedef-single-animation-iteration-count)
 ```
@@ -1747,7 +1677,7 @@ mdn:    <supports-decl> | <supports-selector-fn>
 ```
 - [`system-color`](https://drafts.csswg.org/css-color-4/#typedef-system-color)
 ```
-webref: unknown syntax
+webref: AccentColor | AccentColorText | ActiveText | ButtonBorder | ButtonFace | ButtonText | Canvas | CanvasText | Field | FieldText | GrayText | Highlight | HighlightText | LinkText | Mark | MarkText | SelectedItem | SelectedItemText | VisitedText | <deprecated-color>
 mdn:    AccentColor | AccentColorText | ActiveText | ButtonBorder | ButtonFace | ButtonText | Canvas | CanvasText | Field | FieldText | GrayText | Highlight | HighlightText | LinkText | Mark | MarkText | SelectedItem | SelectedItemText | VisitedText
 ```
 - [`text-edge`](https://drafts.csswg.org/css-inline-3/#typedef-text-edge)
@@ -1772,7 +1702,7 @@ mdn:    <track-breadth> | minmax( <inflexible-breadth> , <track-breadth> ) | fit
 ```
 - [`transform-function`](https://drafts.csswg.org/css-transforms-2/#typedef-transform-function)
 ```
-webref: unknown syntax
+webref: <scale()> | <scaleX()> | <scaleY()> | <scaleZ()> | <translate3d()> | <translate()> | <translateX()> | <translateY()> | <translateZ()> | <rotate3d()> <rotate()> | <rotateX()> | <rotateY()> | <rotateZ()> | <skew()> | <skewX()> | <skewY()> | <matrix3d()> | <matrix()> | <perspective()>
 mdn:    <matrix()> | <translate()> | <translateX()> | <translateY()> | <scale()> | <scaleX()> | <scaleY()> | <rotate()> | <skew()> | <skewX()> | <skewY()> | <matrix3d()> | <translate3d()> | <translateZ()> | <scale3d()> | <scaleZ()> | <rotate3d()> | <rotateX()> | <rotateY()> | <rotateZ()> | <perspective()>
 ```
 - [`try-tactic`](https://drafts.csswg.org/css-anchor-position-1/#typedef-position-try-fallbacks-try-tactic) for `position-try-fallbacks`
@@ -1789,16 +1719,16 @@ mdn:    <xyz> [ <number> | <percentage> | none ]{3}
 
 
 <details>
-<summary>12 types mismatches (out of 38 types in common)</summary>
+<summary>10 types mismatches (out of 38 types in common)</summary>
 
 - [`basic-shape`](https://drafts.csswg.org/css-shapes-1/#typedef-basic-shape)
 ```
-webref: unknown syntax
+webref: <basic-shape-rect> | <circle()> | <ellipse()> | <polygon()> | <path()> | <shape()>
 mdn:    <inset()> | <xywh()> | <rect()> | <circle()> | <ellipse()> | <polygon()> | <path()>
 ```
-- [`blend-mode`](https://drafts.fxtf.org/compositing-2/#ltblendmodegt)
+- [`blend-mode`](https://drafts.csswg.org/compositing-2/#ltblendmodegt)
 ```
-webref: normal | multiply | screen | overlay | darken | lighten | color-dodge |color-burn | hard-light | soft-light | difference | exclusion | hue | saturation | color | luminosity
+webref: normal | darken | multiply | color-burn | lighten | screen | color-dodge | overlay | soft-light | hard-light | difference | exclusion | hue | saturation | color | luminosity
 mdn:    normal | multiply | screen | overlay | darken | lighten | color-dodge | color-burn | hard-light | soft-light | difference | exclusion | hue | saturation | color | luminosity
 ```
 - [`color`](https://drafts.csswg.org/css-color-5/#typedef-color)
@@ -1811,9 +1741,9 @@ mdn:    <color-base> | currentColor | <system-color> | <light-dark()> | <depreca
 webref: inline-block | inline-table | inline-flex | inline-grid
 mdn:    inline-block | inline-list-item | inline-table | inline-flex | inline-grid
 ```
-- [`filter-function`](https://drafts.fxtf.org/filter-effects-1/#typedef-filter-function)
+- [`filter-function`](https://drafts.csswg.org/filter-effects-1/#typedef-filter-function)
 ```
-webref: <blur()> | <brightness()> | <contrast()> | <drop-shadow()> | <grayscale()> | <hue-rotate()> | <invert()> | <opacity()> | <sepia()> | <saturate()>
+webref: blur() | brightness() | contrast() | drop-shadow() | grayscale() | hue-rotate() | invert() | opacity() | sepia() | saturate()
 mdn:    <blur()> | <brightness()> | <contrast()> | <drop-shadow()> | <grayscale()> | <hue-rotate()> | <invert()> | <opacity()> | <saturate()> | <sepia()>
 ```
 - [`image`](https://drafts.csswg.org/css-images-4/#typedef-image)
@@ -1821,20 +1751,10 @@ mdn:    <blur()> | <brightness()> | <contrast()> | <drop-shadow()> | <grayscale(
 webref: <url> | <image()> | <image-set()> | <cross-fade()> | <element()> | <gradient>
 mdn:    <url> | <image()> | <image-set()> | <element()> | <paint()> | <cross-fade()> | <gradient>
 ```
-- [`integer`](https://drafts.csswg.org/css-values-4/#integer-value)
-```
-webref: unknown syntax
-mdn:    <number-token>
-```
 - [`position`](https://drafts.csswg.org/css-values-5/#typedef-position)
 ```
 webref: <position-one> | <position-two> | <position-four>
 mdn:    [ [ left | center | right ] || [ top | center | bottom ] | [ left | center | right | <length-percentage> ] [ top | center | bottom | <length-percentage> ]? | [ [ left | right ] <length-percentage> ] && [ [ top | bottom ] <length-percentage> ] ]
-```
-- [`shape`](https://drafts.csswg.org/css2/#value-def-shape)
-```
-webref: unknown syntax
-mdn:    rect(<top>, <right>, <bottom>, <left>)
 ```
 - [`text-edge`](https://drafts.csswg.org/css-inline-3/#typedef-text-edge)
 ```
@@ -1843,7 +1763,7 @@ mdn:    [ text | cap | ex | ideographic | ideographic-ink ] [ text | alphabetic 
 ```
 - [`transform-function`](https://drafts.csswg.org/css-transforms-2/#typedef-transform-function)
 ```
-webref: unknown syntax
+webref: <scale()> | <scaleX()> | <scaleY()> | <scaleZ()> | <translate3d()> | <translate()> | <translateX()> | <translateY()> | <translateZ()> | <rotate3d()> <rotate()> | <rotateX()> | <rotateY()> | <rotateZ()> | <skew()> | <skewX()> | <skewY()> | <matrix3d()> | <matrix()> | <perspective()>
 mdn:    <matrix()> | <translate()> | <translateX()> | <translateY()> | <scale()> | <scaleX()> | <scaleY()> | <rotate()> | <skew()> | <skewX()> | <skewY()> | <matrix3d()> | <translate3d()> | <translateZ()> | <scale3d()> | <scaleZ()> | <rotate3d()> | <rotateX()> | <rotateY()> | <rotateZ()> | <perspective()>
 ```
 - [`url`](https://drafts.csswg.org/css-values-4/#url-value)

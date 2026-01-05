@@ -1,6 +1,6 @@
 # Gap analysis between MDN data and Webref
 
-Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
+Generated on **2026-01-05T15:39:00.231Z** using **v2.25.0** of MDN data.
 
 ### Missing from webref
 
@@ -175,14 +175,13 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 
 
 <details>
-<summary>24 syntaxes missing from webref</summary>
+<summary>23 syntaxes missing from webref</summary>
 
 - `calc-constant`
 - `cf-final-image`
 - `cf-mixing-image`
 - `composite-style`
 - `deprecated-system-color`
-- `feature-tag-value`
 - `feature-type`
 - `feature-value-block`
 - `feature-value-block-list`
@@ -271,7 +270,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`device-cmyk()`](https://drafts.csswg.org/css-color-5/#funcdef-device-cmyk)
 - [`dynamic-range-limit-mix()`](https://drafts.csswg.org/css-color-hdr-1/#funcdef-dynamic-range-limit-mix)
 - [`fade()`](https://drafts.csswg.org/css-overflow-4/#funcdef-text-overflow-fade) for `text-overflow`
-- [`filter()`](https://drafts.fxtf.org/filter-effects-1/#funcdef-filter)
+- [`filter()`](https://drafts.csswg.org/filter-effects-1/#funcdef-filter)
 - [`first-valid()`](https://drafts.csswg.org/css-values-5/#funcdef-first-valid)
 - [`hdr-color()`](https://drafts.csswg.org/css-color-hdr-1/#funcdef-hdr-color)
 - [`ictcp()`](https://drafts.csswg.org/css-color-hdr-1/#funcdef-ictcp)
@@ -315,7 +314,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 
 
 <details>
-<summary>287 properties missing from mdn</summary>
+<summary>308 properties missing from mdn</summary>
 
 - [`-webkit-align-content`](https://compat.spec.whatwg.org/#propdef--webkit-align-content)
 - [`-webkit-align-items`](https://compat.spec.whatwg.org/#propdef--webkit-align-items)
@@ -424,7 +423,15 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`color-interpolation`](https://svgwg.org/svg2-draft/painting.html#ColorInterpolationProperty)
 - [`column-height`](https://drafts.csswg.org/css-multicol-2/#propdef-column-height)
 - [`column-rule-break`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-break)
-- [`column-rule-outset`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-outset)
+- [`column-rule-edge-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-edge-inset)
+- [`column-rule-edge-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-edge-inset-end)
+- [`column-rule-edge-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-edge-inset-start)
+- [`column-rule-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset)
+- [`column-rule-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-end)
+- [`column-rule-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-start)
+- [`column-rule-interior-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-interior-inset)
+- [`column-rule-interior-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-interior-inset-end)
+- [`column-rule-interior-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-interior-inset-start)
 - [`column-wrap`](https://drafts.csswg.org/css-multicol-2/#propdef-column-wrap)
 - [`continue`](https://drafts.csswg.org/css-overflow-4/#propdef-continue)
 - [`copy-into`](https://drafts.csswg.org/css-gcpm-4/#propdef-copy-into)
@@ -469,13 +476,13 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`event-trigger`](https://drafts.csswg.org/css-animations-2/#propdef-event-trigger)
 - [`event-trigger-name`](https://drafts.csswg.org/css-animations-2/#propdef-event-trigger-name)
 - [`event-trigger-source`](https://drafts.csswg.org/css-animations-2/#propdef-event-trigger-source)
-- [`fill-break`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-break)
-- [`fill-color`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-color)
-- [`fill-image`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-image)
-- [`fill-origin`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-origin)
-- [`fill-position`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-position)
-- [`fill-repeat`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-repeat)
-- [`fill-size`](https://drafts.fxtf.org/fill-stroke-3/#propdef-fill-size)
+- [`fill-break`](https://drafts.csswg.org/fill-stroke/#propdef-fill-break)
+- [`fill-color`](https://drafts.csswg.org/fill-stroke/#propdef-fill-color)
+- [`fill-image`](https://drafts.csswg.org/fill-stroke/#propdef-fill-image)
+- [`fill-origin`](https://drafts.csswg.org/fill-stroke/#propdef-fill-origin)
+- [`fill-position`](https://drafts.csswg.org/fill-stroke/#propdef-fill-position)
+- [`fill-repeat`](https://drafts.csswg.org/fill-stroke/#propdef-fill-repeat)
+- [`fill-size`](https://drafts.csswg.org/fill-stroke/#propdef-fill-size)
 - [`float-defer`](https://drafts.csswg.org/css-page-floats-3/#propdef-float-defer)
 - [`float-offset`](https://drafts.csswg.org/css-page-floats-3/#propdef-float-offset)
 - [`float-reference`](https://drafts.csswg.org/css-page-floats-3/#propdef-float-reference)
@@ -538,13 +545,25 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`row-rule`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule)
 - [`row-rule-break`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-break)
 - [`row-rule-color`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-color)
-- [`row-rule-outset`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-outset)
+- [`row-rule-edge-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-edge-inset)
+- [`row-rule-edge-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-edge-inset-end)
+- [`row-rule-edge-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-edge-inset-start)
+- [`row-rule-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset)
+- [`row-rule-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-end)
+- [`row-rule-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-start)
+- [`row-rule-interior-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-interior-inset)
+- [`row-rule-interior-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-interior-inset-end)
+- [`row-rule-interior-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-interior-inset-start)
 - [`row-rule-style`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-style)
 - [`row-rule-width`](https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-width)
 - [`rule`](https://drafts.csswg.org/css-gaps-1/#propdef-rule)
 - [`rule-break`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-break)
 - [`rule-color`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-color)
-- [`rule-outset`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-outset)
+- [`rule-edge-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-edge-inset)
+- [`rule-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset)
+- [`rule-inset-end`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset-end)
+- [`rule-inset-start`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset-start)
+- [`rule-interior-inset`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-interior-inset)
 - [`rule-overlap`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-overlap)
 - [`rule-style`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-style)
 - [`rule-width`](https://drafts.csswg.org/css-gaps-1/#propdef-rule-width)
@@ -559,18 +578,18 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`spatial-navigation-function`](https://drafts.csswg.org/css-nav-1/#propdef-spatial-navigation-function)
 - [`speak`](https://drafts.csswg.org/css-speech-1/#propdef-speak)
 - [`string-set`](https://drafts.csswg.org/css-content-3/#propdef-string-set)
-- [`stroke-align`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-align)
+- [`stroke-align`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-align)
 - [`stroke-alignment`](https://svgwg.org/specs/strokes/#StrokeAlignmentProperty)
-- [`stroke-break`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-break)
-- [`stroke-dash-corner`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-dash-corner)
-- [`stroke-dash-justify`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-dash-justify)
+- [`stroke-break`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-break)
+- [`stroke-dash-corner`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-dash-corner)
+- [`stroke-dash-justify`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-dash-justify)
 - [`stroke-dashadjust`](https://svgwg.org/specs/strokes/#StrokeDashadjustProperty)
 - [`stroke-dashcorner`](https://svgwg.org/specs/strokes/#StrokeDashcornerProperty)
-- [`stroke-image`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-image)
-- [`stroke-origin`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-origin)
-- [`stroke-position`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-position)
-- [`stroke-repeat`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-repeat)
-- [`stroke-size`](https://drafts.fxtf.org/fill-stroke-3/#propdef-stroke-size)
+- [`stroke-image`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-image)
+- [`stroke-origin`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-origin)
+- [`stroke-position`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-position)
+- [`stroke-repeat`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-repeat)
+- [`stroke-size`](https://drafts.csswg.org/fill-stroke/#propdef-stroke-size)
 - [`text-align-all`](https://drafts.csswg.org/css-text-4/#propdef-text-align-all)
 - [`text-decoration-inset`](https://drafts.csswg.org/css-text-decor-4/#propdef-text-decoration-inset)
 - [`text-decoration-skip-box`](https://drafts.csswg.org/css-text-decor-4/#propdef-text-decoration-skip-box)
@@ -588,6 +607,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`timeline-trigger-range-end`](https://drafts.csswg.org/css-animations-2/#propdef-timeline-trigger-range-end)
 - [`timeline-trigger-range-start`](https://drafts.csswg.org/css-animations-2/#propdef-timeline-trigger-range-start)
 - [`timeline-trigger-source`](https://drafts.csswg.org/css-animations-2/#propdef-timeline-trigger-source)
+- [`trigger-scope`](https://drafts.csswg.org/css-animations-2/#propdef-trigger-scope)
 - [`view-transition-group`](https://drafts.csswg.org/css-view-transitions-2/#propdef-view-transition-group)
 - [`voice-balance`](https://drafts.csswg.org/css-speech-1/#propdef-voice-balance)
 - [`voice-duration`](https://drafts.csswg.org/css-speech-1/#propdef-voice-duration)
@@ -629,21 +649,21 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`::view-transition-group-children()`](https://drafts.csswg.org/css-view-transitions-2/#selectordef-view-transition-group-children)
 - [`:after`](https://drafts.csswg.org/css2/#selectordef-after)
 - [`:before`](https://drafts.csswg.org/css2/#selectordef-before)
-- [`:current()`](https://drafts.csswg.org/selectors-4/#selectordef-current)
+- [`:current()`](https://drafts.csswg.org/selectors-5/#selectordef-current)
 - [`:first-letter`](https://drafts.csswg.org/css2/#selectordef-first-letter)
 - [`:first-line`](https://drafts.csswg.org/css2/#selectordef-first-line)
 - [`:first-of-page`](https://drafts.csswg.org/css-gcpm-4/#selectordef-first-of-page)
 - [`:heading`](https://drafts.csswg.org/selectors-5/#heading-pseudo)
 - [`:heading()`](https://drafts.csswg.org/selectors-5/#heading-functional-pseudo)
 - [`:high-value`](https://drafts.csswg.org/css-forms-1/#selectordef-high-value)
-- [`:interest-source`](https://drafts.csswg.org/selectors-4/#selectordef-interest-source)
-- [`:interest-target`](https://drafts.csswg.org/selectors-4/#selectordef-interest-target)
+- [`:interest-source`](https://drafts.csswg.org/selectors-5/#selectordef-interest-source)
+- [`:interest-target`](https://drafts.csswg.org/selectors-5/#selectordef-interest-target)
 - [`:last-of-page`](https://drafts.csswg.org/css-gcpm-4/#selectordef-last-of-page)
 - [`:link-to()`](https://drafts.csswg.org/css-navigation-1/#link-to-pseudo)
 - [`:low-value`](https://drafts.csswg.org/css-forms-1/#selectordef-low-value)
 - [`:matches()`](https://drafts.csswg.org/selectors-4/#selectordef-matches)
-- [`:nth-col()`](https://drafts.csswg.org/selectors-4/#nth-col-pseudo)
-- [`:nth-last-col()`](https://drafts.csswg.org/selectors-4/#nth-last-col-pseudo)
+- [`:nth-col()`](https://drafts.csswg.org/selectors-5/#nth-col-pseudo)
+- [`:nth-last-col()`](https://drafts.csswg.org/selectors-5/#nth-last-col-pseudo)
 - [`:nth-of-page()`](https://drafts.csswg.org/css-gcpm-4/#selectordef-nth-of-page-n)
 - [`:nth()`](https://drafts.csswg.org/css-gcpm-3/#selectordef-nth)
 - [`:optimal-value`](https://drafts.csswg.org/css-forms-1/#selectordef-optimal-value)
@@ -659,13 +679,13 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`&`](https://drafts.csswg.org/css-nesting-1/#selectordef-)
 - [`+`](https://drafts.csswg.org/selectors-4/#selectordef-adjacent)
 - [`>`](https://drafts.csswg.org/selectors-4/#selectordef-child)
-- [`||`](https://drafts.csswg.org/selectors-4/#selectordef-column)
+- [`||`](https://drafts.csswg.org/selectors-5/#selectordef-column)
 - [`~`](https://drafts.csswg.org/selectors-4/#selectordef-sibling)
 </details>
 
 
 <details>
-<summary>310 syntaxes missing from mdn</summary>
+<summary>316 syntaxes missing from mdn</summary>
 
 - [`-webkit-image-set()`](https://drafts.csswg.org/css-images-4/#funcdef--webkit-image-set)
 - [`(-token`](https://drafts.csswg.org/css-syntax-3/#tokendef-open-paren)
@@ -724,7 +744,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`complex-real-selector`](https://drafts.csswg.org/selectors-4/#typedef-complex-real-selector)
 - [`complex-real-selector-list`](https://drafts.csswg.org/selectors-4/#typedef-complex-real-selector-list)
 - [`complex-selector-unit`](https://drafts.csswg.org/selectors-4/#typedef-complex-selector-unit)
-- [`composite-mode`](https://drafts.fxtf.org/compositing-2/#compositemode)
+- [`composite-mode`](https://drafts.csswg.org/compositing-2/#compositemode)
 - [`content-level`](https://drafts.csswg.org/css-gcpm-4/#typedef-content-level)
 - [`content()`](https://drafts.csswg.org/css-content-3/#funcdef-content)
 - [`contrast-color()`](https://drafts.csswg.org/css-color-6/#funcdef-contrast-color)
@@ -758,9 +778,11 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`event-trigger-event`](https://drafts.csswg.org/css-animations-2/#typedef-event-trigger-event)
 - [`extension-name`](https://drafts.csswg.org/css-extensions-1/#typedef-extension-name)
 - [`fade()`](https://drafts.csswg.org/css-overflow-4/#funcdef-text-overflow-fade) for `text-overflow`
-- [`filter()`](https://drafts.fxtf.org/filter-effects-1/#funcdef-filter)
+- [`feature-index`](https://drafts.csswg.org/css-fonts-4/#feature-index-value)
+- [`filter()`](https://drafts.csswg.org/filter-effects-1/#funcdef-filter)
 - [`first-valid()`](https://drafts.csswg.org/css-values-5/#funcdef-first-valid)
 - [`flex`](https://drafts.csswg.org/css-grid-2/#typedef-flex)
+- [`font-feature-value-type`](https://drafts.csswg.org/css-fonts-4/#typedef-font-feature-values-font-feature-value-type) for `@font-feature-values`
 - [`font-features-tech`](https://drafts.csswg.org/css-fonts-5/#font-features-tech-values)
 - [`font-format`](https://drafts.csswg.org/css-fonts-5/#font-format-values)
 - [`font-src`](https://drafts.csswg.org/css-fonts-4/#typedef-font-src)
@@ -807,7 +829,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`integrity-modifier`](https://drafts.csswg.org/css-values-5/#typedef-request-url-modifier-integrity-modifier) for `<request-url-modifier>`
 - [`integrity()`](https://drafts.csswg.org/css-values-5/#funcdef-request-url-modifier-integrity) for `<request-url-modifier>`
 - [`interpolate()`](https://drafts.csswg.org/css-values-5/#funcdef-interpolate)
-- [`isolation-mode`](https://drafts.fxtf.org/compositing-2/#isolated-propid)
+- [`isolation-mode`](https://drafts.csswg.org/compositing-2/#isolated-propid)
 - [`jzazbz()`](https://drafts.csswg.org/css-color-hdr-1/#funcdef-jzazbz)
 - [`jzczhz()`](https://drafts.csswg.org/css-color-hdr-1/#funcdef-jzczhz)
 - [`layout-box`](https://drafts.csswg.org/css-box-4/#typedef-layout-box)
@@ -846,8 +868,9 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`mq-boolean`](https://drafts.csswg.org/mediaqueries-4/#typedef-mq-boolean)
 - [`navigation-condition`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-condition)
 - [`navigation-in-parens`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-in-parens)
-- [`navigation-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-keyword)
 - [`navigation-location`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location)
+- [`navigation-location-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location-keyword)
+- [`navigation-location-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location-test)
 - [`navigation-param`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param)
 - [`navigation-param-and`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-and)
 - [`navigation-param-expression`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-expression)
@@ -855,8 +878,10 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`navigation-param-key-value`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-key-value)
 - [`navigation-param-or`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-or)
 - [`navigation-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-test)
+- [`navigation-type-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-type-keyword)
+- [`navigation-type-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-type-test)
 - [`number`](https://drafts.csswg.org/css-values-4/#number-value)
-- [`number-optional-number`](https://drafts.fxtf.org/filter-effects-1/#typedef-number-optional-number)
+- [`number-optional-number`](https://drafts.csswg.org/filter-effects-1/#typedef-number-optional-number)
 - [`number-token`](https://drafts.csswg.org/css-syntax-3/#typedef-number-token)
 - [`opentype-tag`](https://drafts.csswg.org/css-fonts-4/#typedef-opentype-tag)
 - [`padding-width`](https://drafts.csswg.org/css2/#value-def-padding-width)
@@ -941,7 +966,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`supports-font-format-fn`](https://drafts.csswg.org/css-conditional-5/#typedef-supports-font-format-fn)
 - [`supports-font-tech-fn`](https://drafts.csswg.org/css-conditional-5/#typedef-supports-font-tech-fn)
 - [`supports()`](https://drafts.csswg.org/css-conditional-5/#funcdef-supports)
-- [`svg-paint`](https://drafts.fxtf.org/fill-stroke-3/#typedef-svg-paint)
+- [`svg-paint`](https://drafts.csswg.org/fill-stroke/#typedef-svg-paint)
 - [`syntax`](https://drafts.csswg.org/css-values-5/#typedef-syntax)
 - [`syntax-combinator`](https://drafts.csswg.org/css-values-5/#typedef-syntax-combinator)
 - [`syntax-component`](https://drafts.csswg.org/css-values-5/#typedef-syntax-component)
@@ -971,6 +996,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`url()`](https://drafts.csswg.org/css-values-4/#funcdef-url)
 - [`var-args`](https://drafts.csswg.org/css-variables-2/#typedef-var-args)
 - [`vertical-line-command`](https://drafts.csswg.org/css-shapes-1/#typedef-shape-vertical-line-command) for `shape()`
+- [`voice-family-name`](https://drafts.csswg.org/css-speech-1/#typedef-voice-family-voice-family-name) for `voice-family`
 - [`wcag2`](https://drafts.csswg.org/css-color-6/#typedef-wcag2)
 - [`wcag2()`](https://drafts.csswg.org/css-color-6/#funcdef-contrast-color-wcag2) for `contrast-color()`
 - [`whitespace-token`](https://drafts.csswg.org/css-syntax-3/#typedef-whitespace-token)
@@ -981,7 +1007,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 
 
 <details>
-<summary>467 types missing from mdn</summary>
+<summary>474 types missing from mdn</summary>
 
 - [`(-token`](https://drafts.csswg.org/css-syntax-3/#tokendef-open-paren)
 - [`)-token`](https://drafts.csswg.org/css-syntax-3/#tokendef-close-paren)
@@ -1020,7 +1046,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`auto-line-color-list`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-line-color-list)
 - [`auto-line-style-list`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-line-style-list)
 - [`auto-line-width-list`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-line-width-list)
-- [`auto-repeat`](https://drafts.csswg.org/css-grid-2/#typedef-auto-repeat)
+- [`auto-repeat`](https://drafts.csswg.org/css-grid-3/#typedef-auto-repeat)
 - [`auto-repeat-line-color`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-repeat-line-color)
 - [`auto-repeat-line-style`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-repeat-line-style)
 - [`auto-repeat-line-width`](https://drafts.csswg.org/css-gaps-1/#typedef-auto-repeat-line-width)
@@ -1053,7 +1079,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`CDO-token`](https://drafts.csswg.org/css-syntax-3/#typedef-cdo-token)
 - [`cf-image`](https://drafts.csswg.org/css-images-4/#typedef-cf-image)
 - [`class-selector`](https://drafts.csswg.org/selectors-4/#typedef-class-selector)
-- [`clip-source`](https://drafts.fxtf.org/css-masking-1/#typedef-clip-source)
+- [`clip-source`](https://drafts.csswg.org/css-masking-1/#typedef-clip-source)
 - [`cmyk-component`](https://drafts.csswg.org/css-color-5/#typedef-cmyk-component)
 - [`colon-token`](https://drafts.csswg.org/css-syntax-3/#typedef-colon-token)
 - [`color-base`](https://drafts.csswg.org/css-color-5/#typedef-color-base)
@@ -1078,8 +1104,8 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`complex-selector`](https://drafts.csswg.org/selectors-4/#typedef-complex-selector)
 - [`complex-selector-list`](https://drafts.csswg.org/selectors-4/#typedef-complex-selector-list)
 - [`complex-selector-unit`](https://drafts.csswg.org/selectors-4/#typedef-complex-selector-unit)
-- [`composite-mode`](https://drafts.fxtf.org/compositing-2/#compositemode)
-- [`compositing-operator`](https://drafts.fxtf.org/css-masking-1/#typedef-compositing-operator)
+- [`composite-mode`](https://drafts.csswg.org/compositing-2/#compositemode)
+- [`compositing-operator`](https://drafts.csswg.org/css-masking-1/#typedef-compositing-operator)
 - [`compound-selector`](https://drafts.csswg.org/selectors-4/#typedef-compound-selector)
 - [`compound-selector-list`](https://drafts.csswg.org/selectors-4/#typedef-compound-selector-list)
 - [`conic-gradient-syntax`](https://drafts.csswg.org/css-images-4/#typedef-conic-gradient-syntax)
@@ -1131,12 +1157,15 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`explicit-track-list`](https://drafts.csswg.org/css-grid-2/#typedef-explicit-track-list)
 - [`extension-name`](https://drafts.csswg.org/css-extensions-1/#typedef-extension-name)
 - [`family-name`](https://drafts.csswg.org/css-fonts-4/#family-name-value)
+- [`feature-index`](https://drafts.csswg.org/css-fonts-4/#feature-index-value)
+- [`feature-tag-value`](https://drafts.csswg.org/css-fonts-4/#feature-tag-value) for `font-feature-settings`
 - [`feature-value-name`](https://drafts.csswg.org/css-fonts-4/#feature-value-name-value)
-- [`filter-value-list`](https://drafts.fxtf.org/filter-effects-1/#typedef-filter-value-list)
+- [`filter-value-list`](https://drafts.csswg.org/filter-effects-1/#typedef-filter-value-list)
 - [`final-bg-layer`](https://drafts.csswg.org/css-backgrounds-4/#typedef-final-bg-layer)
 - [`fixed-breadth`](https://drafts.csswg.org/css-grid-2/#typedef-fixed-breadth)
 - [`fixed-repeat`](https://drafts.csswg.org/css-grid-2/#typedef-fixed-repeat)
 - [`fixed-size`](https://drafts.csswg.org/css-grid-2/#typedef-fixed-size)
+- [`font-feature-value-type`](https://drafts.csswg.org/css-fonts-4/#typedef-font-feature-values-font-feature-value-type) for `@font-feature-values`
 - [`font-features-tech`](https://drafts.csswg.org/css-fonts-5/#font-features-tech-values)
 - [`font-format`](https://drafts.csswg.org/css-fonts-5/#font-format-values)
 - [`font-src`](https://drafts.csswg.org/css-fonts-4/#typedef-font-src)
@@ -1162,7 +1191,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`generic-incomplete`](https://drafts.csswg.org/css-fonts-4/#typedef-generic-incomplete)
 - [`generic-script-specific`](https://drafts.csswg.org/css-fonts-4/#typedef-generic-script-specific)
 - [`generic-voice`](https://drafts.csswg.org/css-speech-1/#typedef-generic-voice)
-- [`geometry-box`](https://drafts.fxtf.org/css-masking-1/#typedef-geometry-box)
+- [`geometry-box`](https://drafts.csswg.org/css-masking-1/#typedef-geometry-box)
 - [`grid-line`](https://drafts.csswg.org/css-grid-2/#typedef-grid-row-start-grid-line) for `grid-column-end,grid-column-start,grid-row-end,grid-row-start`
 - [`hash-token`](https://drafts.csswg.org/css-syntax-3/#typedef-hash-token)
 - [`hex-color`](https://drafts.csswg.org/css-color-4/#typedef-hex-color)
@@ -1192,7 +1221,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`init-descriptors`](https://drafts.csswg.org/css-navigation-1/#typedef-init-descriptors)
 - [`input-position`](https://drafts.csswg.org/css-values-5/#typedef-calc-interpolate-input-position) for `calc-interpolate(),calc-interpolate(),color-interpolate(),color-interpolate(),interpolate(),interpolate(),transform-interpolate(),transform-interpolate()`
 - [`integrity-modifier`](https://drafts.csswg.org/css-values-5/#typedef-request-url-modifier-integrity-modifier) for `<request-url-modifier>`
-- [`isolation-mode`](https://drafts.fxtf.org/compositing-2/#isolated-propid)
+- [`isolation-mode`](https://drafts.csswg.org/compositing-2/#isolated-propid)
 - [`keyframe-block`](https://drafts.csswg.org/css-animations-1/#typedef-keyframe-block)
 - [`keyframe-selector`](https://drafts.csswg.org/css-animations-1/#typedef-keyframe-selector)
 - [`keyframes-name`](https://drafts.csswg.org/css-animations-1/#typedef-keyframes-name)
@@ -1226,10 +1255,10 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`link-condition-base`](https://drafts.csswg.org/css-navigation-1/#typedef-link-condition-base)
 - [`margin-width`](https://drafts.csswg.org/css2/#value-def-margin-width)
 - [`marker-ref`](https://svgwg.org/svg2-draft/painting.html#DataTypeMarkerRef)
-- [`mask-layer`](https://drafts.fxtf.org/css-masking-1/#typedef-mask-layer)
-- [`mask-reference`](https://drafts.fxtf.org/css-masking-1/#typedef-mask-reference)
-- [`mask-source`](https://drafts.fxtf.org/css-masking-1/#typedef-mask-source)
-- [`masking-mode`](https://drafts.fxtf.org/css-masking-1/#typedef-masking-mode)
+- [`mask-layer`](https://drafts.csswg.org/css-masking-1/#typedef-mask-layer)
+- [`mask-reference`](https://drafts.csswg.org/css-masking-1/#typedef-mask-reference)
+- [`mask-source`](https://drafts.csswg.org/css-masking-1/#typedef-mask-source)
+- [`masking-mode`](https://drafts.csswg.org/css-masking-1/#typedef-masking-mode)
 - [`media-and`](https://drafts.csswg.org/mediaqueries-5/#typedef-media-and)
 - [`media-condition`](https://drafts.csswg.org/mediaqueries-5/#typedef-media-condition)
 - [`media-condition-without-or`](https://drafts.csswg.org/mediaqueries-5/#typedef-media-condition-without-or)
@@ -1262,8 +1291,9 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`namespace-prefix`](https://drafts.csswg.org/css-namespaces-3/#typedef-namespace-prefix)
 - [`navigation-condition`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-condition)
 - [`navigation-in-parens`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-in-parens)
-- [`navigation-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-keyword)
 - [`navigation-location`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location)
+- [`navigation-location-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location-keyword)
+- [`navigation-location-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-location-test)
 - [`navigation-param`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param)
 - [`navigation-param-and`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-and)
 - [`navigation-param-expression`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-expression)
@@ -1271,11 +1301,13 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`navigation-param-key-value`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-key-value)
 - [`navigation-param-or`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-param-or)
 - [`navigation-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-test)
+- [`navigation-type-keyword`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-type-keyword)
+- [`navigation-type-test`](https://drafts.csswg.org/css-navigation-1/#typedef-navigation-type-test)
 - [`ndash-dimension`](https://drafts.csswg.org/css-syntax-3/#typedef-ndash-dimension)
 - [`ndashdigit-dimension`](https://drafts.csswg.org/css-syntax-3/#typedef-ndashdigit-dimension)
 - [`ndashdigit-ident`](https://drafts.csswg.org/css-syntax-3/#typedef-ndashdigit-ident)
 - [`ns-prefix`](https://drafts.csswg.org/selectors-4/#typedef-ns-prefix)
-- [`number-optional-number`](https://drafts.fxtf.org/filter-effects-1/#typedef-number-optional-number)
+- [`number-optional-number`](https://drafts.csswg.org/filter-effects-1/#typedef-number-optional-number)
 - [`number-token`](https://drafts.csswg.org/css-syntax-3/#typedef-number-token)
 - [`numeric-figure-values`](https://drafts.csswg.org/css-fonts-4/#numeric-figure-values)
 - [`numeric-fraction-values`](https://drafts.csswg.org/css-fonts-4/#numeric-fraction-values)
@@ -1289,7 +1321,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`page-selector`](https://drafts.csswg.org/css-page-3/#typedef-page-selector)
 - [`page-selector-list`](https://drafts.csswg.org/css-page-3/#typedef-page-selector-list)
 - [`page-size`](https://drafts.csswg.org/css-page-3/#typedef-page-size-page-size) for `size`
-- [`paint`](https://drafts.fxtf.org/fill-stroke-3/#typedef-paint)
+- [`paint`](https://drafts.csswg.org/fill-stroke/#typedef-paint)
 - [`paint-box`](https://drafts.csswg.org/css-box-4/#typedef-paint-box)
 - [`palette-identifier`](https://drafts.csswg.org/css-fonts-4/#typedef-font-palette-palette-identifier) for `font-palette`
 - [`palette-mix()`](https://drafts.csswg.org/css-fonts-4/#typedef-font-palette-palette-mix) for `font-palette`
@@ -1407,7 +1439,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`supports-font-tech-fn`](https://drafts.csswg.org/css-conditional-5/#typedef-supports-font-tech-fn)
 - [`supports-in-parens`](https://drafts.csswg.org/css-conditional-3/#typedef-supports-in-parens)
 - [`supports-selector-fn`](https://drafts.csswg.org/css-conditional-4/#typedef-supports-selector-fn)
-- [`svg-paint`](https://drafts.fxtf.org/fill-stroke-3/#typedef-svg-paint)
+- [`svg-paint`](https://drafts.csswg.org/fill-stroke/#typedef-svg-paint)
 - [`symbol`](https://drafts.csswg.org/css-counter-styles-3/#typedef-symbol)
 - [`symbols-type`](https://drafts.csswg.org/css-counter-styles-3/#typedef-symbols-type)
 - [`syntax`](https://drafts.csswg.org/css-values-5/#typedef-syntax)
@@ -1443,6 +1475,7 @@ Generated on **2025-12-10T09:04:53.154Z** using **v2.25.0** of MDN data.
 - [`var-args`](https://drafts.csswg.org/css-variables-2/#typedef-var-args)
 - [`vertical-line-command`](https://drafts.csswg.org/css-shapes-1/#typedef-shape-vertical-line-command) for `shape()`
 - [`visual-box`](https://drafts.csswg.org/css-box-4/#typedef-visual-box)
+- [`voice-family-name`](https://drafts.csswg.org/css-speech-1/#typedef-voice-family-voice-family-name) for `voice-family`
 - [`wcag2`](https://drafts.csswg.org/css-color-6/#typedef-wcag2)
 - [`whitespace-token`](https://drafts.csswg.org/css-syntax-3/#typedef-whitespace-token)
 - [`whole-value`](https://drafts.csswg.org/css-values-5/#whole-value)
