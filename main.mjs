@@ -35,7 +35,8 @@ import path from "node:path";
 /************************************************************
  * Prepare consolidated CSS from Webref data
  ***********************************************************/
-const webrefData = await css.listAll();
+// const webrefData = await css.listAll();
+import webrefData from '../../w3c/webref/curated/css.json' with { type: 'json' };
 
 const categorized = {
   // At-rules are under an "atrules" key in Webref, "atRules" in MDN data.
@@ -221,6 +222,81 @@ for (const category of ['properties', 'types']) {
 
 
 /************************************************************
+ * Compute the list of shorthands missing from Webref and
+ * those not identified as shorthands in MDN Data.
+ ***********************************************************/
+function isMDNPropertyShorthand(property) {
+  return Array.isArray(property.animationType) ||
+    Array.isArray(property.initial) ||
+    Array.isArray(property.percentages) ||
+    Array.isArray(property.computed);
+}
+const missingShorthands = {
+  webref: [],
+  mdn: []
+};
+const missingLonghands = {
+  webref: [],
+  mdn: []
+};
+for (const property of categorized.properties) {
+  const mdnProperty = mdn.css.properties[property.name];
+  if (!mdnProperty) {
+    continue;
+  }
+  if (property.longhands && !isMDNPropertyShorthand(mdnProperty)) {
+    missingShorthands.mdn.push(Object.assign({ mdn_url: mdnProperty.mdn_url }, property));
+  }
+  else if (isMDNPropertyShorthand(mdnProperty) && !property.longhands) {
+    missingShorthands.webref.push(Object.assign({ mdn_url: mdnProperty.mdn_url }, property));
+  }
+  else if (property.longhands) {
+    let mdnLonghands = [];
+    if (Array.isArray(mdnProperty.animationType)) {
+      mdnLonghands = mdnProperty.animationType;
+    }
+    else if (Array.isArray(mdnProperty.initial)) {
+      mdnLonghands = mdnProperty.initial;
+    }
+    else if (Array.isArray(mdnProperty.computed)) {
+      mdnLonghands = mdnProperty.computed;
+    }
+    else {
+      mdnLonghands = mdnProperty.percentages;
+    }
+    for (const longhand of property.longhands) {
+      if (!mdnLonghands.find(l => l === longhand)) {
+        const missing = missingLonghands.mdn.find(prop => prop.name === property.name);
+        if (missing) {
+          missing.missing.push(longhand);
+        }
+        else {
+          missingLonghands.mdn.push(Object.assign({
+            missing: [longhand],
+            mdn_url: mdnProperty.mdn_url
+          }, property));
+        }
+      }
+    }
+    for (const longhand of mdnLonghands) {
+      if (!property.longhands.find(l => l === longhand)) {
+        const missing = missingLonghands.webref.find(prop => prop.name === property.name);
+        if (missing) {
+          missing.missing.push(longhand);
+        }
+        else {
+          missingLonghands.webref.push(Object.assign({
+            missing: [longhand],
+            mdn_url: mdnProperty.mdn_url
+          }, property));
+        }
+      }
+    }
+  }
+}
+
+
+/************************************************************
  * Write gap report
  ***********************************************************/
 const generated = `Generated on **${new Date().toISOString()}** using **v${mdnPackage.version}** of MDN data.`;
@@ -349,6 +425,56 @@ ${reportPatches(patches[category][type])}
   }
 }
 await writeFile('report-patches.md', report.join('\n'), 'utf8');
+
+
+/************************************************************
+ * Write shorthands/longhands report
+ ***********************************************************/
+report = ['# Shorthands mismatches between MDN data and Webref'];
+report.push('');
+report.push(generated);
+report.push('');
+if (missingShorthands.webref.length > 0) {
+  report.push(`
+<details>
+<summary>${missingShorthands.webref.length} shorthands not identified as such in Webref</summary>
+`);
+  for (const property of missingShorthands.webref) {
+    report.push(`- [\`${property.name}\`](${property.href}) - [MDN page](${property.mdn_url})`);
+  }
+  report.push(`</details>`);
+}
+if (missingShorthands.mdn.length > 0) {
+  report.push(`
+<details>
+<summary>${missingShorthands.mdn.length} shorthands not identified as such in MDN</summary>
+`);
+  for (const property of missingShorthands.mdn) {
+    report.push(`- [\`${property.name}\`](${property.href}) - [MDN page](${property.mdn_url})`);
+  }
+  report.push(`</details>`);
+}
+if (missingLonghands.webref.length > 0) {
+  report.push(`
+<details>
+<summary>${missingLonghands.webref.length} shorthand properties with missing longhands in Webref</summary>
+`);
+  for (const property of missingLonghands.webref) {
+    report.push(`- [\`${property.name}\`](${property.href}) - [MDN page](${property.mdn_url}) - ${property.missing.map(p => '\`' + p + '\`').join(', ')}`);
+  }
+  report.push(`</details>`);
+}
+if (missingLonghands.mdn.length > 0) {
+  report.push(`
+<details>
+<summary>${missingLonghands.mdn.length} shorthand properties with missing longhands in MDN</summary>
+`);
+  for (const property of missingLonghands.mdn) {
+    report.push(`- [\`${property.name}\`](${property.href}) - [MDN page](${property.mdn_url}) - ${property.missing.map(p => '\`' + p + '\`').join(', ')}`);
+  }
+  report.push(`</details>`);
+}
+await writeFile('report-shorthands.md', report.join('\n'), 'utf8');
 
 
 /************************************************************
